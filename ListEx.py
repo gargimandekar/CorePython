@@ -1,0 +1,36 @@
+list1Value=[]
+print(list1Value)
+list2=[1]
+print(list2)
+[1, 2, 3]
+print([1, 2, 3])
+num=[1,2]
+print(num)
+num.append(3)
+print(num)
+str=["Gargi","is","good"]
+print(str)  
+str.append("student")
+print(str)
+mix=[1,"Gargi",3.5]
+print(mix)
+mix.append("student2")
+print(mix)
+emptyList=[]
+print(emptyList)
+emptyList.append("firstItem")
+print(emptyList)
+emptyList.append(2)
+print(emptyList)
+emptyList.append(3.5)
+print(emptyList)        
+emptyList.append([1,2,3])
+print(emptyList)
+emptyList.append(["a","b","c"])
+print(emptyList)
+emptyList.append(["x",1,2.5])
+print(emptyList)
+print(len(emptyList))
+print(emptyList[0])
+print(emptyList[1]) 
+print(emptyList[5])
